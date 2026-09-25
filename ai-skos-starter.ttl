@@ -79,3 +79,27 @@ ex:AIEthics a skos:Concept ;
     skos:definition "The study and application of ethical principles to the development and use of AI systems."@en ;
     skos:broader ex:ArtificialIntelligence ;
     skos:inScheme ex:AI-Scheme .
+
+# AI Applications
+ex:AIApplications a skos:Concept ;
+    skos:prefLabel "AI Applications"@en ;
+    skos:altLabel "Artificial Intelligence Applications"@en ;
+    skos:definition "Applications of artificial intelligence across different domains and use cases."@en ;
+    skos:broader ex:ArtificialIntelligence ;
+    skos:inScheme ex:AI-Scheme .
+
+# AI in Libraries
+ex:AIinLibraries a skos:Concept ;
+    skos:prefLabel "AI in Libraries"@en ;
+    skos:altLabel "Library AI"@en ;
+    skos:definition "The application of artificial intelligence technologies to library services, resources, and operations."@en ;
+    skos:broader ex:AIApplications ;
+    skos:inScheme ex:AI-Scheme .
+
+# Library Automation
+ex:LibraryAutomation a skos:Concept ;
+    skos:prefLabel "Library Automation"@en ;
+    skos:definition "The use of information and communication technologies to automate and support library services and operations."@en ;
+    skos:broader ex:AIinLibraries ;
+    skos:related ex:MachineLearning ;
+    skos:inScheme ex:AI-Scheme .
